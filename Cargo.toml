@@ -13,6 +13,7 @@ categories = ["command-line-utilities"]
 
 exclude = [
 	"url2json",
+	"url2json.wasm",
 ]
 
 [lints.rust]
