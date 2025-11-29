@@ -3,6 +3,18 @@ name = "rs-url2json"
 version = "0.1.0"
 edition = "2024"
 
+description = "Converts the URL string to a json"
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-url2json"
+homepage = "https://github.com/takanoriyanagitani/rs-url2json"
+documentation = "https://docs.rs/rs-url2json/latest"
+keywords = ["url", "json", "wasi", "structured"]
+categories = ["command-line-utilities"]
+
+exclude = [
+	"url2json",
+]
+
 [lints.rust]
 unsafe_code = "forbid"
 
